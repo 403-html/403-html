@@ -5,6 +5,8 @@
 [![dev.to](https://img.shields.io/badge/dev.to-inanoniloquent-blue?style=flat-square&logo=dev.to)](https://dev.to/inanoniloquent)
 ![NPM Downloads by package author](https://img.shields.io/npm-stat/dw/tstepien?label=npm%20packages%20downloads)
 
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-darkgreen?style=flat-square&logo=kofi)](https://ko-fi.com/403html)
+
 ## Featured projects
 
 | Project | Description |
