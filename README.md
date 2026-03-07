@@ -5,15 +5,13 @@
 [![dev.to](https://img.shields.io/badge/dev.to-inanoniloquent-blue?style=flat-square&logo=dev.to)](https://dev.to/inanoniloquent)
 ![NPM Downloads by package author](https://img.shields.io/npm-stat/dw/tstepien?label=npm%20packages%20downloads)
 
-I’m passionate about quality engineering — not just finding bugs, but building scalable, reliable systems that prevent them. My focus is on automation, continuous improvement of processes, and delivering high-quality software that people enjoy using.
+## Featured projects
 
-# Technologies & Tools I Enjoy
+| Project | Description |
+|--------|-------------|
+| [the-qa-architecture-handbook](https://github.com/403-html/the-qa-architecture-handbook) | Guide to scalable QA systems and testing architecture |
+| [pluma](https://github.com/403-html/pluma) | Minimal feature flags management tool |
 
-- Languages: `JavaScript`/`TypeScript` (any other if needed, `Rust` seems nice, isn't?)
-- Testing frameworks: `Playwright`, `Jest`, `k6`
-- CI/CD: `GitHub Actions`, `Docker`
+## About
 
-## GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=403-html&show_icons=true&theme=radical)
-
+I’m passionate about quality engineering. Not just finding bugs, but building scalable, reliable systems that prevent them. My focus is on automation, continuous improvement of processes, and delivering high-quality software that people enjoy using.
