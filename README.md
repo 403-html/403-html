@@ -13,6 +13,7 @@
 |--------|-------------|
 | [the-qa-architecture-handbook](https://github.com/403-html/the-qa-architecture-handbook) | Guide to scalable QA systems and testing architecture |
 | [pluma](https://github.com/403-html/pluma) | Minimal feature flags management tool |
+| [nillsec](https://github.com/403-html/nillsec) | Git/storing-safe secrets vault |
 
 ## About
 
